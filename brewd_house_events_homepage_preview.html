@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew’d House Events</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream:#f6f2ec;
+      --espresso:#2a1f16;
+      --gold:#c9a45c;
+      --burnt:#8a4f2a;
+    }
+
+    body {
+      margin:0;
+      font-family:'Inter',sans-serif;
+      color:#1b1b1b;
+      background:linear-gradient(180deg,var(--cream),#efe6da);
+    }
+
+    header {
+      position:relative;
+      height:100vh;
+      background:
+        radial-gradient(circle at top, rgba(201,164,92,0.35), rgba(0,0,0,0.85)),
+        linear-gradient(180deg, rgba(0,0,0,0.5), rgba(0,0,0,0.9));
+      color:#fff;
+    }
+
+    nav {
+      position:absolute;
+      top:0;
+      width:100%;
+      padding:28px 64px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    nav strong {
+      letter-spacing:0.12em;
+      font-size:14px;
+      color:var(--gold);
+    }
+
+    nav a {
+      color:#fff;
+      margin-left:26px;
+      text-decoration:none;
+      font-size:13px;
+      letter-spacing:0.18em;
+      text-transform:uppercase;
+      opacity:0.85;
+      transition:opacity .3s,color .3s;
+    }
+
+    nav a:hover { opacity:1; color:var(--gold); }
+
+    .hero {
+      position:absolute;
+      inset:0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+
+    .logo-frame {
+      padding:60px 76px;
+      border:3px solid rgba(201,164,92,0.8);
+      border-radius:26px;
+      background:linear-gradient(145deg, rgba(25,18,12,0.9), rgba(120,80,40,0.45));
+      backdrop-filter: blur(10px);
+      box-shadow:0 50px 100px rgba(0,0,0,0.6);
+      transform:rotate(-2deg);
+      transition:all .6s ease;
+    }
+
+    .logo-frame::after {
+      content:'';
+      position:absolute;
+      inset:-14px;
+      border-radius:32px;
+      border:1px dashed rgba(201,164,92,0.5);
+      pointer-events:none;
+    }
+
+    .logo-frame:hover { transform:rotate(0deg) scale(1.03); }
+
+    .logo-frame img {
+      width:220px;
+      margin-bottom:22px;
+      filter:drop-shadow(0 18px 36px rgba(0,0,0,0.8));
+    }
+
+    .logo-frame p {
+      font-size:14px;
+      letter-spacing:0.28em;
+      text-transform:uppercase;
+      color:#f2ddb1;
+    }
+
+    section {
+      padding:120px 15% 110px;
+      max-width:1400px;
+      margin:0 auto;
+    }
+
+    section:nth-of-type(even) {
+      background:linear-gradient(180deg,#fffaf2,#f1e5d6);
+    }
+
+    h2 {
+      font-family:'Playfair Display',serif;
+      font-size:44px;
+      margin-bottom:22px;
+      letter-spacing:0.02em;
+      color:var(--espresso);
+    }
+
+    h2::after {
+      content:'';
+      display:block;
+      width:80px;
+      height:4px;
+      margin-top:18px;
+      background:linear-gradient(90deg,var(--gold),var(--burnt));
+      border-radius:4px;
+    }
+
+    .lead {
+      font-family:'Playfair Display',serif;
+      font-size:21px;
+      max-width:700px;
+      color:#6a4c2c;
+      margin-bottom:34px;
+    }
+
+    .body-copy {
+      font-size:17px;
+      line-height:1.85;
+      max-width:780px;
+    }
+
+    .gallery {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:26px;
+      margin-top:52px;
+    }
+
+    .gallery img {
+      width:100%;
+      border-radius:10px;
+      box-shadow:0 22px 40px rgba(0,0,0,0.25);
+      transition:transform .6s ease, box-shadow .6s ease;
+    }
+
+    .gallery img:hover {
+      transform:translateY(-10px);
+      box-shadow:0 36px 64px rgba(0,0,0,0.35);
+    }
+
+    footer {
+      background:#14100c;
+      color:#d8c9a3;
+      padding:56px;
+      text-align:center;
+      font-size:13px;
+      letter-spacing:0.12em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <strong>BREW’D HOUSE EVENTS</strong>
+    <div>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Journey</a>
+      <a href="#">Partners</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="logo-frame">
+      <img src="https://via.placeholder.com/300x300.png?text=BREW%E2%80%99D+HOUSE" alt="Brew’d House Events Logo" />
+      <p>Curating Culture · Creating Experiences</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2>Who We Are</h2>
+  <p class="lead">A cultural events house rooted in music, artistry, and human connection.</p>
+  <p class="body-copy">Brew’d House Events is a full-service Event Production and Management company dedicated to crafting memorable, artistically engaging experiences that celebrate creativity, culture, and connection across Southern Africa.</p>
+</section>
+
+<section>
+  <h2>Our Story</h2>
+  <p class="lead">From intimate gatherings to large-scale cultural moments.</p>
+  <p class="body-copy">Founded in 2025 by Tshepo Pitso, Brew’d House emerged from a passion for soulful music and beautifully curated cultural experiences that connect generations and communities.</p>
+</section>
+
+<section>
+  <h2>Culture in Motion</h2>
+  <p class="lead">Captured moments from the spaces we curate and the people who bring them alive.</p>
+  <div class="gallery">
+    <img src="https://via.placeholder.com/800x600.png?text=Live+Performance" alt="Live performance" />
+    <img src="https://via.placeholder.com/800x600.png?text=Audience+Energy" alt="Audience moment" />
+    <img src="https://via.placeholder.com/800x600.png?text=Hip-Hop+Culture" alt="Hip-hop collective" />
+  </div>
+</section>
+
+<footer>
+  © 2026 Brew’d House Events · Southern Africa
+</footer>
+
+</body>
+</html>
